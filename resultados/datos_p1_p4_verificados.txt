@@ -1,0 +1,153 @@
+﻿=== P1-P4 VERIFICADOS (SRV-FS01, CLIENTE-01, SRV-DC01) ===
+=== P1: SRV-FS01 Get-VpnServerIPsecConfiguration ===
+
+
+EncryptionType                 : RequireEncryption
+Ikev2Ports                     : 128
+SstpPorts                      : 0
+GrePorts                       : 0
+IdleDisconnect(s)              : 300
+L2tpPorts                      : 0
+SADataSizeForRenegotiation(KB) : 33553408
+SALifeTime(s)                  : 3600
+
+
+
+=== P1: SRV-FS01 Server Certificate SigAlg & KeySize ===
+
+
+Subject    : CN=vpn-labvpn.duckdns.org
+Issuer     : CN=labvpn-SRV-FS01-CA, DC=labvpn, DC=test
+SigAlg     : sha256RSA
+KeyAlgo    : RSA
+KeyBits    : 2048
+NotBefore  : 16/11/2026 23:01:08
+NotAfter   : 16/11/2028 23:11:08
+Thumbprint : 9918312F856A752F6D7B802C1F4CE236FC86B6E2
+
+
+
+=== P2: SRV-FS01 Real Physical & Virtual Memory + Pagefile ===
+
+
+TotalVisibleMemorySize : 2620456
+FreePhysicalMemory     : 785800
+TotalVirtualMemorySize : 3341352
+FreeVirtualMemory      : 1704260
+
+
+
+
+
+Name              : C:\pagefile.sys
+AllocatedBaseSize : 704
+CurrentUsage      : 84
+PeakUsage         : 87
+
+
+
+=== P4: SRV-FS01 Firewall Log Files & Profile Settings ===
+
+Name               Length LastWriteTime      
+----               ------ -------------      
+pfirewall.log     8268277 15/12/2026 21:41:23
+pfirewall.log.old       0 15/12/2026 21:12:23
+
+
+
+Name    Enabled DefaultInboundAction DefaultOutboundAction LogMaxSizeKilobytes LogAllowed LogBlock
+                                                                                                ed
+----    ------- -------------------- --------------------- ------------------- ---------- --------
+Domain     True                Block                 Allow               16384      False     True
+Private    True                Block                 Allow               16384      False     True
+Public     True                Block                 Allow               16384      False     True
+
+
+=== P1: CLIENTE-01 Get-VpnConnection & IPsec Config ===
+
+
+Name                 : VPN-LABVPN-EXP
+ServerAddress        : vpn-labvpn.duckdns.org
+TunnelType           : Ikev2
+AuthenticationMethod : {Eap}
+EncryptionLevel      : Required
+SplitTunneling       : True
+
+
+
+Get-VpnConnectionIPsecConfiguration : El término 'Get-VpnConnectionIPsecConfiguration' no se reconoce como nombre de 
+un cmdlet, función, archivo de script o programa ejecutable. Compruebe si escribió correctamente el nombre o, si 
+incluyó una ruta de acceso, compruebe que dicha ruta es correcta e inténtelo de nuevo.
+En C:\Users\Public\Documents\_p_cl_p1b.ps1: 5 Carácter: 1
++ Get-VpnConnectionIPsecConfiguration -ConnectionName "VPN-LABVPN-EXP"  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-VpnConnectionIPsecConfiguration:String) [], CommandNotFoundExceptio 
+   n
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+RASDIAL_EXIT=0
+=== P1: Active MainModeSA & QuickModeSA (Child SA / PFS) ===
+
+
+LocalEndpoint   : 192.168.254.50
+RemoteEndpoint  : 192.168.254.148
+CipherAlgorithm : DES3
+HashAlgorithm   : SHA1
+KeyModule       : IkeV2
+GroupId         : DH2
+
+
+
+
+
+LocalEndpoint              : 192.168.254.50
+RemoteEndpoint             : 192.168.254.148
+FirstTransformType         : EspAuthAndCipher
+FirstIntegrityAlgorithm    : SHA1
+SecondTransformType        : None
+SecondIntegrityAlgorithm   : None
+QuickModeKeyModule         : 
+PerfectForwardSecrecyGroup : 
+
+LocalEndpoint              : 192.168.254.50
+RemoteEndpoint             : 192.168.254.148
+FirstTransformType         : EspAuthAndCipher
+FirstIntegrityAlgorithm    : SHA1
+SecondTransformType        : None
+SecondIntegrityAlgorithm   : None
+QuickModeKeyModule         : 
+PerfectForwardSecrecyGroup : 
+
+
+
+=== P3: SRV-DC01 Security Events (4625, 4776, 6273) for Betzabeth ===
+[12/18/2026 11:38:14] ID=4776 | Código de error:	0x0
+[12/18/2026 11:37:32] ID=4776 | Código de error:	0x0
+[12/15/2026 21:45:37] ID=4776 | Código de error:	0x0
+[12/15/2026 21:28:07] ID=4776 | Código de error:	0x0
+[12/15/2026 21:28:05] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:33] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:31] ID=4625 | Error de una cuenta al iniciar sesión. ; Nombre de cuenta:		SRV-DC01$ ; Tipo de inicio de sesión:			3 ; Cuenta con error de inicio de sesión: ; Nombre de cuenta:		Betzabeth ; Información de error: ; Motivo del error:		Nombre de usuario desconocido o contraseña incorrecta ; Estado:			0xC000006D ; Subestado:		0xC000006A ; Este evento se genera cuando se produce un error en una solicitud de inicio de sesión. Lo genera el equipo al que se intentó tener acceso. ; El campo Tipo de inicio de sesión indica la clase de inicio de sesión que se solicitó. Los tipos más comunes son 2 (interactivo) y 3 (red). ; - Nombre de paquete indica el subprotocolo que se usó entre los protocolos NTLM.
+[12/15/2026 21:27:26] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:20] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:17] ID=4625 | Error de una cuenta al iniciar sesión. ; Nombre de cuenta:		SRV-DC01$ ; Tipo de inicio de sesión:			3 ; Cuenta con error de inicio de sesión: ; Nombre de cuenta:		Betzabeth ; Información de error: ; Motivo del error:		Nombre de usuario desconocido o contraseña incorrecta ; Estado:			0xC000006D ; Subestado:		0xC000006A ; Este evento se genera cuando se produce un error en una solicitud de inicio de sesión. Lo genera el equipo al que se intentó tener acceso. ; El campo Tipo de inicio de sesión indica la clase de inicio de sesión que se solicitó. Los tipos más comunes son 2 (interactivo) y 3 (red). ; - Nombre de paquete indica el subprotocolo que se usó entre los protocolos NTLM.
+[12/15/2026 21:27:10] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:04] ID=4776 | Código de error:	0x0
+[12/15/2026 21:27:03] ID=4625 | Error de una cuenta al iniciar sesión. ; Nombre de cuenta:		SRV-DC01$ ; Tipo de inicio de sesión:			3 ; Cuenta con error de inicio de sesión: ; Nombre de cuenta:		Betzabeth ; Información de error: ; Motivo del error:		Nombre de usuario desconocido o contraseña incorrecta ; Estado:			0xC000006D ; Subestado:		0xC000006A ; Este evento se genera cuando se produce un error en una solicitud de inicio de sesión. Lo genera el equipo al que se intentó tener acceso. ; El campo Tipo de inicio de sesión indica la clase de inicio de sesión que se solicitó. Los tipos más comunes son 2 (interactivo) y 3 (red). ; - Nombre de paquete indica el subprotocolo que se usó entre los protocolos NTLM.
+[12/15/2026 21:26:59] ID=4776 | Código de error:	0x0
+[12/15/2026 21:26:54] ID=4776 | Código de error:	0x0
+=== P3: AD msNPAllowDialin exact attribute for Betzabeth and Narcisa ===
+
+SamAccountName Enabled msNPAllowDialin
+-------------- ------- ---------------
+Betzabeth         True                
+
+
+
+SamAccountName Enabled msNPAllowDialin
+-------------- ------- ---------------
+Narcisa           True                
+
+
+TCP_BURST_8S: packets=129057 pps=16122.2
+UDP_BURST_8S: packets=423100 pps=52866.3

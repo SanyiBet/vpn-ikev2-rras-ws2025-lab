@@ -1,0 +1,246 @@
+﻿  [E3_ev_dc] ExitCode=0
+
+TimeCreated           Id Summary                                                                  
+-----------           -- -------                                                                  
+15/12/2026 21:28:05 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			1 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:38 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Intruder_10 | 	Nombre de cuenta completo:	LABVPN\Intruder_10 | 	  
+                         Nombre de cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	         
+                         Dirección IPv4 NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			
+                         SRV-FS01 | 	Tipo de puerto NAS:			Virtual | 	Puerto NAS:			6 | 	Nombre   
+                         de directiva de solicitud de conexión:	Usar autenticación de Windows     
+                         para todos los usuarios | 	Nombre de directiva de red:		- | 	Código de   
+                         motivo:			8 | 	Motivo:				La cuenta de usuario especificada no existe.   
+15/12/2026 21:27:36 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			6 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:27:33 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			6 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:29 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			5 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:27:26 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			5 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:24 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Intruder_8 | 	Nombre de cuenta completo:	LABVPN\Intruder_8 | 	    
+                         Nombre de cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	         
+                         Dirección IPv4 NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			
+                         SRV-FS01 | 	Tipo de puerto NAS:			Virtual | 	Puerto NAS:			5 | 	Nombre   
+                         de directiva de solicitud de conexión:	Usar autenticación de Windows     
+                         para todos los usuarios | 	Nombre de directiva de red:		- | 	Código de   
+                         motivo:			8 | 	Motivo:				La cuenta de usuario especificada no existe.   
+15/12/2026 21:27:23 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			5 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:27:20 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			5 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:14 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			4 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:27:10 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			4 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:08 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Intruder_6 | 	Nombre de cuenta completo:	LABVPN\Intruder_6 | 	    
+                         Nombre de cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	         
+                         Dirección IPv4 NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			
+                         SRV-FS01 | 	Tipo de puerto NAS:			Virtual | 	Puerto NAS:			4 | 	Nombre   
+                         de directiva de solicitud de conexión:	Usar autenticación de Windows     
+                         para todos los usuarios | 	Nombre de directiva de red:		- | 	Código de   
+                         motivo:			8 | 	Motivo:				La cuenta de usuario especificada no existe.   
+15/12/2026 21:27:07 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			4 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:27:04 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			4 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:27:02 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			3 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:26:59 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			3 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:26:58 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Intruder_4 | 	Nombre de cuenta completo:	LABVPN\Intruder_4 | 	    
+                         Nombre de cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	         
+                         Dirección IPv4 NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			
+                         SRV-FS01 | 	Tipo de puerto NAS:			Virtual | 	Puerto NAS:			3 | 	Nombre   
+                         de directiva de solicitud de conexión:	Usar autenticación de Windows     
+                         para todos los usuarios | 	Nombre de directiva de red:		- | 	Código de   
+                         motivo:			8 | 	Motivo:				La cuenta de usuario especificada no existe.   
+15/12/2026 21:26:56 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			3 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:26:54 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			3 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:26:52 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			2 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:26:49 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			2 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:26:47 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Intruder_2 | 	Nombre de cuenta completo:	LABVPN\Intruder_2 | 	    
+                         Nombre de cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	         
+                         Dirección IPv4 NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			
+                         SRV-FS01 | 	Tipo de puerto NAS:			Virtual | 	Puerto NAS:			2 | 	Nombre   
+                         de directiva de solicitud de conexión:	Usar autenticación de Windows     
+                         para todos los usuarios | 	Nombre de directiva de red:		- | 	Código de   
+                         motivo:			8 | 	Motivo:				La cuenta de usuario especificada no existe.   
+15/12/2026 21:26:46 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			2 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+15/12/2026 21:26:45 6272 El servidor de directivas de redes concedió acceso a un usuario. | 	     
+                         Nombre de cuenta:			LABVPN\Betzabeth | 	Nombre de cuenta completo:	      
+                         labvpn.test/Employess/Users/Betzabeth Cajamarca | 	Nombre de cuenta:			- 
+                         | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4 de NAS:		- | 	  
+                         Dirección IPv6 de NAS:		- | 	Identificador de NAS:			SRV-FS01 | 	Tipo de 
+                         puerto NAS:			Virtual | 	Puerto NAS:			2 | 	Nombre de directiva de       
+                         solicitud de conexión:	Usar autenticación de Windows para todos los      
+                         usuarios | 	Nombre de directiva de red:		Permitir_VPN_IKEv2_Grupo_VPN    
+15/12/2026 21:26:42 6273 El Servidor de directivas de redes denegó el acceso a un usuario. |      
+                         Ponte en contacto con el administrador del Servidor de directivas de     
+                         redes para obtener más información. | 	Nombre de cuenta:			              
+                         LABVPN\Narcisa | 	Nombre de cuenta completo:	LABVPN\Narcisa | 	Nombre de 
+                         cuenta:			- | 	Nombre de cuenta completo:	- | NAS: | 	Dirección IPv4     
+                         NAS:		- | 	Dirección IPv6 NAS:		- | 	Identificador NAS:			SRV-FS01 | 	   
+                         Tipo de puerto NAS:			Virtual | 	Puerto NAS:			1 | 	Nombre de directiva  
+                         de solicitud de conexión:	Usar autenticación de Windows para todos los   
+                         usuarios | 	Nombre de directiva de red:		- | 	Código de motivo:			48 | 	 
+                         Motivo:				La solicitud de conexión no coincidía con ninguna directiva   
+                         de red configurada.                                                      
+
+
