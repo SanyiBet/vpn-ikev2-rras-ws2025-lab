@@ -246,16 +246,17 @@ ax1.legend(loc="upper center", bbox_to_anchor=(0.5, 1.13), ncol=1, fontsize=7.8,
 ax1.spines["top"].set_visible(False)
 ax1.spines["right"].set_visible(False)
 
-# Panel B: VPN Setup Time (s) under bursts
+# Panel B: VPN Setup Time (s) under bursts (only successful connections: n=7, n=3, n=5)
 cols_t = ["#2E7D32", "#F57C00", "#C62828"]
+ok_counts = [int(av[av["Condition"] == ck]["ConnectSuccess"].sum()) for ck in cond_keys]
 bt = ax2.bar(x4, conn_mean, yerr=conn_sd, capsize=3.5, width=0.52, color=cols_t, edgecolor="#222222")
-for bar, sd, md in zip(bt, conn_sd, conn_med):
+for bar, sd, md, nk in zip(bt, conn_sd, conn_med, ok_counts):
     h = bar.get_height()
-    lbl = f"{h:.2f} s\n(Mdn {md:.2f})".replace(".", ",")
+    lbl = f"{h:.2f} s\n(Mdn {md:.2f}; n={nk})".replace(".", ",")
     ax2.annotate(lbl, xy=(bar.get_x() + bar.get_width()/2, h + sd),
-                 xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
+                 xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=7.6, fontweight="bold")
 ax2.set_ylabel("Tiempo de establecimiento VPN (s)")
-ax2.set_title("(b) Demora de negociaciÃ³n IKEv2", pad=26)
+ax2.set_title("(b) Demora IKEv2 (sesiones exitosas)", pad=26)
 ax2.set_xticks(x4)
 ax2.set_xticklabels(cond_lbls, fontsize=8.3)
 ax2.set_ylim(0, 18.2)
