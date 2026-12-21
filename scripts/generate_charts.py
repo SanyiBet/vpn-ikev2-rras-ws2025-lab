@@ -110,19 +110,19 @@ for bars, stds in [(c1, cpu_idle_s), (c2, cpu_syn_s), (c3, cpu_udp_s)]:
     for bar, sd in zip(bars, stds):
         h = bar.get_height()
         top_y = h + sd
-        ax2.annotate(f"{h:.1f}%", xy=(bar.get_x() + bar.get_width()/2, top_y),
+        ax2.annotate(f"{h:.1f}%".replace(".", ","), xy=(bar.get_x() + bar.get_width()/2, top_y),
                      xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.3, fontweight="bold")
 
 ax2.set_ylabel("Uso de CPU en SRV-FS01 (%)")
 ax2.set_title("(b) Consumo de CPU ante rÃ¡fagas TCP/UDP (media Â± DE)", pad=28)
 ax2.set_xticks(x2)
-ax2.set_xticklabels(["E1\n(FW OFF*)", "E2\n(FW OFF*)", "E3\n(FW estricto)"])
+ax2.set_xticklabels(["E1\n(Sin cortafuegos*)", "E2\n(Sin cortafuegos*)", "E3\n(Cortafuegos estricto)"])
 ax2.set_ylim(0, 114)
 ax2.legend(loc="upper center", bbox_to_anchor=(0.5, 1.13), ncol=3, fontsize=8.2, frameon=True)
 ax2.spines["top"].set_visible(False)
 ax2.spines["right"].set_visible(False)
 
-fig.suptitle("ExposiciÃ³n WAN y carga de CPU ante rÃ¡fagas (*E1â€“E2 con firewall desactivado deliberadamente)",
+fig.suptitle("ExposiciÃ³n WAN y carga de CPU ante rÃ¡fagas (*E1â€“E2 con cortafuegos desactivado deliberadamente)",
              fontsize=10.2, fontweight="bold", y=0.98)
 fig.tight_layout(rect=[0, 0, 1, 0.93])
 fig.savefig(os.path.join(CAP_DIR, "fig2_h2_cpu_ataques.png"))
@@ -131,7 +131,7 @@ plt.close(fig)
 # ==============================================================================
 # FIGURA 3: H3 - DesempeÃ±o del tÃºnel IKEv2 (Latencia RTT y Ancho de banda TCP/UDP)
 # ==============================================================================
-labels_h3 = ["Ref.\n(Sin VPN)", "E1\n(IKEv2)", "E2\n(+NPS)", "E3\n(+Firewall)"]
+labels_h3 = ["Ref.\n(Sin VPN)", "E1\n(IKEv2)", "E2\n(+NPS)", "E3\n(+Cortafuegos)"]
 prefixes_h3 = ["ref_novpn", "E1_h3", "E2_h3", "E3_h3"]
 rtt_m, rtt_s, tcp_m, tcp_s, udp_m, udp_s, jit_m, jit_s = [], [], [], [], [], [], [], []
 for pf in prefixes_h3:
@@ -157,10 +157,10 @@ r2 = ax1.bar(x3 + w3/2, jit_m, yerr=jit_s, capsize=3.5, width=w3, label="Jitter 
 for bars, stds in [(r1, rtt_s), (r2, jit_s)]:
     for bar, sd in zip(bars, stds):
         h = bar.get_height()
-        ax1.annotate(f"{h:.2f}", xy=(bar.get_x() + bar.get_width()/2, h + sd),
+        ax1.annotate(f"{h:.2f}".replace(".", ","), xy=(bar.get_x() + bar.get_width()/2, h + sd),
                      xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.3, fontweight="bold")
 ax1.set_ylabel("Milisegundos (ms)")
-ax1.set_title("(a) Latencia RTT y jitter (n=10 corridas)", pad=26)
+ax1.set_title("(a) Latencia RTT y jitter (n = 10 corridas)", pad=26)
 ax1.set_xticks(x3)
 ax1.set_xticklabels(labels_h3)
 ax1.set_ylim(0, 4.7)
@@ -176,10 +176,10 @@ ax2.axhline(0.2, color="#D32F2F", linestyle="--", linewidth=1.6, label="Umbral (
 for bars, stds in [(b_tcp, tcp_s[1:]), (b_udp, udp_s[1:])]:
     for bar, sd in zip(bars, stds):
         h = bar.get_height()
-        ax2.annotate(f"{h:.1f}", xy=(bar.get_x() + bar.get_width()/2, h + sd),
+        ax2.annotate(f"{h:.1f}".replace(".", ","), xy=(bar.get_x() + bar.get_width()/2, h + sd),
                      xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.5, fontweight="bold")
 ax2.set_ylabel("Rendimiento efectivo (Mbps)")
-ax2.set_title(f"(b) Rendimiento del tÃºnel (Ref. TCP = {tcp_m[0]:.1f} Mbps)", pad=26)
+ax2.set_title(f"(b) Rendimiento del tÃºnel (Ref. TCP = {tcp_m[0]:.1f} Mbps)".replace(".", ","), pad=26)
 ax2.set_xticks(x3v)
 ax2.set_xticklabels(labels_h3[1:])
 ax2.set_ylim(0, 68)
@@ -238,7 +238,7 @@ for bar in b_d:
     ax1.annotate(f"{h:.1f}%".replace(".", ","), xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3),
                  textcoords="offset points", ha="center", va="bottom", fontsize=8.4, fontweight="bold", color="#BF360C")
 ax1.set_ylabel("Porcentaje (%)")
-ax1.set_title("(a) C3+C5: Disponibilidad VPN y DPC", pad=26)
+ax1.set_title("(a) Disponibilidad VPN y % DPC Time", pad=26)
 ax1.set_xticks(x4)
 ax1.set_xticklabels(cond_lbls, fontsize=8.3)
 ax1.set_ylim(0, 92)
@@ -246,28 +246,28 @@ ax1.legend(loc="upper center", bbox_to_anchor=(0.5, 1.13), ncol=1, fontsize=7.8,
 ax1.spines["top"].set_visible(False)
 ax1.spines["right"].set_visible(False)
 
-# Panel B: C3+C5 VPN Setup Time (s) under bursts
+# Panel B: VPN Setup Time (s) under bursts
 cols_t = ["#2E7D32", "#F57C00", "#C62828"]
 bt = ax2.bar(x4, conn_mean, yerr=conn_sd, capsize=3.5, width=0.52, color=cols_t, edgecolor="#222222")
 for bar, sd, md in zip(bt, conn_sd, conn_med):
     h = bar.get_height()
-    lbl = f"{h:.2f} s\n(Med {md:.2f})".replace(".", ",")
+    lbl = f"{h:.2f} s\n(Mdn {md:.2f})".replace(".", ",")
     ax2.annotate(lbl, xy=(bar.get_x() + bar.get_width()/2, h + sd),
                  xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
 ax2.set_ylabel("Tiempo de establecimiento VPN (s)")
-ax2.set_title("(b) C3+C5: Demora IKEv2 (p = 0,0051)", pad=26)
+ax2.set_title("(b) Demora de negociaciÃ³n IKEv2", pad=26)
 ax2.set_xticks(x4)
 ax2.set_xticklabels(cond_lbls, fontsize=8.3)
 ax2.set_ylim(0, 18.2)
 ax2.spines["top"].set_visible(False)
 ax2.spines["right"].set_visible(False)
 
-# Panel C: C2 (E3a vs E3b) & C4 (Same-host No-VPN vs VPN) TCP Throughput (log scale)
+# Panel C: Factor-control TCP Throughput (log scale)
 y_lbls = [
-    "C4: VPN IKEv2\nâ†’ SRV-FS01 (15 s)",
-    "C2: E3a FW sin log\nâ†’ SRV-DC01 (8 s)",
-    "C2: E3b FW + log\nâ†’ SRV-DC01 (8 s)",
-    "C4: Sin VPN (FW ON)\nâ†’ SRV-FS01 (15 s)",
+    "VPN IKEv2\na SRV-FS01 (15 s)",
+    "E3 sin registro\na SRV-DC01 (8 s)",
+    "E3 con registro\na SRV-DC01 (8 s)",
+    "Sin VPN (con filtro)\na SRV-FS01 (15 s)",
 ]
 y_means = [c4v_t.mean(), c2a_t.mean(), c2b_t.mean(), c4n_t.mean()]
 y_sds   = [c4v_t.std(ddof=1), c2a_t.std(ddof=1), c2b_t.std(ddof=1), c4n_t.std(ddof=1)]
@@ -282,12 +282,12 @@ for bar, m, sd in zip(bh, y_means, y_sds):
 ax3.set_yticks(y_pos)
 ax3.set_yticklabels(y_lbls, fontsize=8.2)
 ax3.set_xlabel("Rendimiento TCP efectivo (Mbps, escala log)")
-ax3.set_title("(c) C2 y C4: Aislamiento de factores TCP", pad=26)
+ax3.set_title("(c) Control de rendimiento TCP", pad=26)
 ax3.spines["top"].set_visible(False)
 ax3.spines["right"].set_visible(False)
 
-fig.suptitle("Pruebas complementarias de resiliencia operativa (C3+C5) y validez interna (C2 y C4, n = 10)",
-             fontsize=10.6, fontweight="bold", y=0.98)
+fig.suptitle("Verificaciones complementarias de disponibilidad bajo rÃ¡fagas y control de desempeÃ±o (n = 10)",
+             fontsize=10.5, fontweight="bold", y=0.98)
 fig.tight_layout(rect=[0, 0, 1, 0.92])
 fig.savefig(os.path.join(CAP_DIR, "fig4_bloque_c_resiliencia_y_validez.png"))
 plt.close(fig)
