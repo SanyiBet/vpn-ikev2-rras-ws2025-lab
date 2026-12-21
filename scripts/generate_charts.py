@@ -238,7 +238,7 @@ for bar in b_d:
     ax1.annotate(f"{h:.1f}%".replace(".", ","), xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3),
                  textcoords="offset points", ha="center", va="bottom", fontsize=8.4, fontweight="bold", color="#BF360C")
 ax1.set_ylabel("Porcentaje (%)")
-ax1.set_title("(a) Disponibilidad VPN y % DPC Time", pad=26)
+ax1.set_title("(a) Disponibilidad VPN y DPC (n = 10)", pad=26)
 ax1.set_xticks(x4)
 ax1.set_xticklabels(cond_lbls, fontsize=8.3)
 ax1.set_ylim(0, 92)
@@ -283,11 +283,11 @@ for bar, m, sd in zip(bh, y_means, y_sds):
 ax3.set_yticks(y_pos)
 ax3.set_yticklabels(y_lbls, fontsize=8.2)
 ax3.set_xlabel("Rendimiento TCP efectivo (Mbps, escala log)")
-ax3.set_title("(c) Control de rendimiento TCP", pad=26)
+ax3.set_title("(c) Control TCP (n = 10/cond.)", pad=26)
 ax3.spines["top"].set_visible(False)
 ax3.spines["right"].set_visible(False)
 
-fig.suptitle("Verificaciones complementarias de disponibilidad bajo rÃ¡fagas y control de desempeÃ±o (n = 10)",
+fig.suptitle("Verificaciones complementarias de disponibilidad bajo rÃ¡fagas y control de desempeÃ±o",
              fontsize=10.5, fontweight="bold", y=0.98)
 fig.tight_layout(rect=[0, 0, 1, 0.92])
 fig.savefig(os.path.join(CAP_DIR, "fig4_bloque_c_resiliencia_y_validez.png"))
